@@ -5,9 +5,7 @@ import cors from 'cors';
 const apiRouter = require('./src/routes')
 const app: any = express();
 //define cors configs
-app.use(cors({
-    origin: `${process.env.CLIENT_URL}`
-}));
+app.use(cors());
 
 //set up server's port
 const PORT: any = process.env.PORT || 3000;
@@ -22,5 +20,4 @@ app.use('', apiRouter);
 app.listen(PORT, () => {
     console.log(`Listening on port ${PORT}`);
 });
-
 
