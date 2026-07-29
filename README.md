@@ -11,8 +11,7 @@ TODO sample app to easy integrate [stripe](https://stripe.com/es-us) in your pro
 
 
 ## git clone
-```bash
-git clone https://github.com/Count-I/todo-stripe-integration.git
+```
 ```
 ## Initialize
 Install dependencies
@@ -23,7 +22,6 @@ Run the server
 ```bash
 npm run dev --prefix .\backend\
 ```
-or directly from de [backend](https://github.com/Count-I/todo-stripe-integration/tree/main/backend) directoy
 ```bash
 npm install
 ```
